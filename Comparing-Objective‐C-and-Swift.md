@@ -29,26 +29,23 @@ Objective-C and Swift, while both central to Apple's ecosystem, originate from d
     While convenient, this can obscure the fact that these are actually method calls under the hood. It might appear as though direct access to instance variables is occurring, which is not the case.  
 # Swift:
 * **Function and Method Syntax:** Swift's function and method syntax is more streamlined, which can sometimes obscure the intent compared to Objective-C's more verbose method names:
-```swift
-Copy code
-myArray.add(anObject)```. 
-
-While this is concise, it may not immediately convey as much information as the Objective-C equivalent.  
+    ```swift
+    myArray.add(anObject)
+    ```
+    While this is concise, it may not immediately convey as much information as the Objective-C equivalent.  
 
 * **Named Parameters:** Swift also supports named parameters, which can help in making code more readable, though it is less enforced than in Objective-C:  
-```swift
-Copy code
-myView.setFrame(CGRect(x: 0, y: 0, width: 100, height: 100))```  
-
-This maintains some clarity, but not as much as Objective-C’s naming conventions.
+    ```swift
+    myView.setFrame(CGRect(x: 0, y: 0, width: 100, height: 100))
+    ```
+    This maintains some clarity, but not as much as Objective-C’s naming conventions.
 
 * **Properties and Dot Syntax:** In Swift, dot syntax is used consistently for property access, blurring the line between computed properties and stored properties:  
-```swift
-Copy code
-object.property = value;
-value = object.property;```. 
-
-This makes Swift code look clean and modern, but it can obscure whether a property is simple storage or involves computation or side effects.  
+    ```swift
+    object.property = value;
+    value = object.property;
+    ```
+    This makes Swift code look clean and modern, but it can obscure whether a property is simple storage or involves computation or side effects.  
 
 * **Value Types vs. Reference Types:** Swift has a strong preference for value types (structs and enums) over reference types (classes). This can lead to more predictable and safer code by avoiding common issues with reference semantics such as unintended side effects from shared state. Swift’s value types are copied when assigned or passed, which aligns with its goal of clarity and safety:  
 ```swift
