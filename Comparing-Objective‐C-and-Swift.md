@@ -3,11 +3,10 @@ Objective-C and Swift, while both central to Apple's ecosystem, originate from d
 
 # Objective-C: 
 * **Message-Passing Syntax:** Objective-C's method calling syntax, inspired by Smalltalk, uses brackets and descriptive method names that can make the intent of code more explicit. For example:  
-```objc
-[myArray addObject:anObject];
-```  
-
-This clearly indicates that an object is being added to an array.  
+    ```objc
+    [myArray addObject:anObject];
+    ```
+    This clearly indicates that an object is being added to an array.  
 
 * **Named Parameters:** Objective-C method names often incorporate the names of parameters, which makes it clear what each parameter represents:   
 ```objc
