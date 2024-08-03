@@ -48,17 +48,17 @@ Objective-C and Swift, while both central to Apple's ecosystem, originate from d
     This makes Swift code look clean and modern, but it can obscure whether a property is simple storage or involves computation or side effects.  
 
 * **Value Types vs. Reference Types:** Swift has a strong preference for value types (structs and enums) over reference types (classes). This can lead to more predictable and safer code by avoiding common issues with reference semantics such as unintended side effects from shared state. Swift’s value types are copied when assigned or passed, which aligns with its goal of clarity and safety:  
-```swift
-Copy code
-struct Point {
-    var x: Int
-    var y: Int
-}
+    ```swift
+    struct Point {
+        var x: Int
+        var y: Int
+    }
 
-var a = Point(x: 0, y: 0)
-var b = a
-b.x = 10
-// 'a' remains unchanged, showing clear separation of values```. 
+    var a = Point(x: 0, y: 0)
+    var b = a
+    b.x = 10
+    // 'a' remains unchanged, showing clear separation of values
+    ``` 
 
 # Comparative Analysis
 
@@ -70,14 +70,14 @@ b.x = 10
 
 # Misuse and Unexpected Results
 * **Objective-C:** There is a risk of misuse when developers assume dot syntax is always safe for property access, not realizing that it might involve more than just setting or getting a value. For example, computed properties or properties with custom getters and setters might have side effects or perform additional logic:  
-```objc
-Copy code
-object.property = newValue; // Calls [object setProperty:newValue]```. 
+    ```objc
+    object.property = newValue; // Calls [object setProperty:newValue]
+    ``` 
 
 * **Swift:** In Swift, the dot syntax is ubiquitous, so developers must be aware of the distinctions between stored and computed properties:
-```swift
-Copy code
-object.property = newValue // This might involve computation or side effects```  
+    ```swift
+    object.property = newValue // This might involve computation or side effects
+    ```  
 
 # Cocoa Framework and Encapsulation
 
