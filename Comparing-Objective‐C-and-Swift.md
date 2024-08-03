@@ -9,27 +9,24 @@ Objective-C and Swift, while both central to Apple's ecosystem, originate from d
     This clearly indicates that an object is being added to an array.  
 
 * **Named Parameters:** Objective-C method names often incorporate the names of parameters, which makes it clear what each parameter represents:   
-```objc
-[myView setFrame:CGRectMake(0, 0, 100, 100)];
-```  
-
-This shows that a frame is being set with specific coordinates and dimensions.  
+    ```objc
+    [myView setFrame:CGRectMake(0, 0, 100, 100)];
+    ```
+    This shows that a frame is being set with specific coordinates and dimensions.  
 
 * **Traditional Getters and Setters:** In traditional Objective-C, properties are accessed through explicit getter and setter methods:
-```objc
-[object setProperty:value];
-value = [object property];
-```  
-
-This makes it clear that method calls are being made, and it aligns with the message-passing paradigm of Objective-C.  
+    ```objc
+    [object setProperty:value];
+    value = [object property];
+    ```
+    This makes it clear that method calls are being made, and it aligns with the message-passing paradigm of Objective-C.  
 
 * **Dot Syntax:** Introduced to make the language more approachable, dot syntax provides a shorthand for property access:
-```objc
-object.property = value;
-value = object.property;
-```  
-
-While convenient, this can obscure the fact that these are actually method calls under the hood. It might appear as though direct access to instance variables is occurring, which is not the case.  
+    ```objc
+    object.property = value;
+    value = object.property;
+    ```
+    While convenient, this can obscure the fact that these are actually method calls under the hood. It might appear as though direct access to instance variables is occurring, which is not the case.  
 # Swift:
 * **Function and Method Syntax:** Swift's function and method syntax is more streamlined, which can sometimes obscure the intent compared to Objective-C's more verbose method names:
 ```swift
